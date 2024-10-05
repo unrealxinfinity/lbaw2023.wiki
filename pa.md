@@ -1546,7 +1546,7 @@ URL to the product:[ http://lbawYYgg.lbaw.fe.up.pt](http://lbawYYgg.lbaw.fe.up.p
 ![image8](uploads/b349c23985ca0ffdcd5444177c6ea70f/image6.png)
 
 
-[Link to the video](https://git.fe.up.pt/lbaw/lbaw2324/lbaw2314/-/blob/main/docs/lbaw2314.mp4)
+[Link to the video](https://github.com/unrealxinfinity/lbaw2023/tree/main/docs/lbaw2314.mp4)
 
 
 ## **Revision history**
