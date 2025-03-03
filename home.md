@@ -1,6 +1,6 @@
 # MineMax
 
-> Project vision.
+>  For Minecraft players seeking to better manage their multiplayer worlds, MineMax is a platform that offers a project management platform catered to the Minecraft community. With the ability to manage their world's activities on multiple scales, be it a measly task or the project it belongs to, players can build healthier and more organised playing spaces for everyone.
 
 ## Project Components
 
